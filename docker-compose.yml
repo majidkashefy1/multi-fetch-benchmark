@@ -1,0 +1,37 @@
+version: "3.8"
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - php
+      - go
+      - python
+      - node
+      - rust
+
+  php:
+    build: ./php
+    ports:
+      - "8081:80"
+
+  go:
+    build: ./go
+    ports:
+      - "8082:8082"
+
+  python:
+    build: ./python
+    ports:
+      - "8083:8083"
+
+  node:
+    build: ./node
+    ports:
+      - "8084:8084"
+
+  rust:
+    build: ./rust
+    ports:
+      - "8085:8085"
